@@ -1,0 +1,13 @@
+store_id,store_name,region,city_tier,holding_cost_per_unit
+STR_BLR_01,Bengaluru Indiranagar Flagship,South,Tier 1,22
+STR_HYD_01,Hyderabad Banjara Hills Hub,South,Tier 1,18
+STR_CHN_01,Chennai Express Avenue Store,South,Tier 1,19
+STR_VJA_01,Vijayawada MG Road Store,South,Tier 2,12
+STR_MUM_01,Mumbai Linking Road Flagship,West,Tier 1,28
+STR_PUN_01,Pune Koregaon Park Store,West,Tier 1,20
+STR_AHM_01,Ahmedabad CG Road Store,West,Tier 2,14
+STR_DEL_01,Delhi Connaught Place Hub,North,Tier 1,26
+STR_GUR_01,Gurugram CyberHub Store,North,Tier 1,25
+STR_JAI_01,Jaipur MI Road Store,North,Tier 2,13
+STR_KOL_01,Kolkata Park Street Store,East,Tier 1,17
+STR_BHU_01,Bhubaneswar Janpath Store,East,Tier 2,11
